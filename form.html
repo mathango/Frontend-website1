@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login & Register</title>
+  <link rel="stylesheet" href="form.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Login Form -->
+
+  <div id="loginForm" class="form-box active">
+    <h2>Login</h2>
+    <input type="email" id="loginEmail" placeholder="Email">
+    <input type="password" id="loginPassword" placeholder="Password">
+    <button onclick="login()">Login</button>
+    <p>Don't have an account? <span onclick="showRegister()">Register</span></p>
+  </div>
+
+
+  <!-- Register Form -->
+   
+  <div id="registerForm" class="form-box">
+    <h2>Register</h2>
+    <input type="text" id="regName" placeholder="Full Name">
+    <input type="email" id="regEmail" placeholder="Email">
+    <input type="password" id="regPassword" placeholder="Password">
+    <button onclick="register()">Register</button>
+    <p>Already have an account? <span onclick="showLogin()">Login</span></p>
+  </div>
+
+
+</div>
+
+<script src="form.js"></script>
+</body>
+</html>
